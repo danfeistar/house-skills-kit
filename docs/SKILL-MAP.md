@@ -28,7 +28,6 @@
 | 要打通"蓄客→开盘"整场战役的协同 | `launch-integrated-campaign-sop` |
 | 要做工程进度与品质播报 | `engineering-progress-broadcast-sop` |
 | 要做老带新、口碑、客诉隔离 | `customer-advocacy-referral-sop` |
-| 美业门店（美容/美发/美甲/SPA）客户问办卡/升级/涨价/老客维护/唤客 | `beauty-talk-library`（泛行业包） |
 | 要拿房源委托、签独家、防跳单 | `broker-listing-sop` |
 | 要给二手客户配房、带看、议价、过户 | `broker-client-deal-sop` |
 | 要接租赁委托、带看、签租约、处理欠租退租 | `broker-lease-sop` |
