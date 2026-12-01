@@ -9,11 +9,17 @@ on:
 jobs:
   self-check:
     name: 仓库自检 (py${{ matrix.python-version }})
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.runs-on }}
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.8", "3.12"]
+        include:
+          # ubuntu-24.04 runner 镜像已移除 Python 3.8（2024-10 EOL），
+          # py3.8 检查必须钉在 ubuntu-22.04 上，否则 setup 步骤直接失败
+          - python-version: "3.8"
+            runs-on: ubuntu-22.04
+          - python-version: "3.12"
+            runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
